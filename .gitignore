@@ -16,3 +16,4 @@ Release/
 *.su
 *.idb
 *.pdb
+/Hardware/Button_Controlled_LED_State_Machine/History
