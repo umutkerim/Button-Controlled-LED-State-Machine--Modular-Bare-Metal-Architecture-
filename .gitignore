@@ -1,0 +1,18 @@
+# STM32CubeIDE / Eclipse
+.metadata/
+.settings/
+Debug/
+Release/
+*.log
+
+# Object files / build outputs
+*.o
+*.elf
+*.hex
+*.map
+
+# IDE temp / debug info
+*.dwo
+*.su
+*.idb
+*.pdb
