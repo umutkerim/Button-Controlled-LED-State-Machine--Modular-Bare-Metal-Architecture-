@@ -1,0 +1,4 @@
+Record=TopLevelDocument|FileName=SchematicMain.SchDoc|SheetNumber=1
+Record=SheetSymbol|SourceDocument=SchematicMain.SchDoc|Designator=U_DigitalInputs|SchDesignator=U_DigitalInputs|FileName=DigitalInputs.SchDoc|SheetNumber=2|SymbolType=Normal|RawFileName=DigitalInputs.SchDoc|DesignItemId= |SourceLibraryName= |ObjectKind=Sheet Symbol|RevisionGUID= |ItemGUID= |VaultGUID= 
+Record=SheetSymbol|SourceDocument=SchematicMain.SchDoc|Designator=U_LED_OUT|SchDesignator=U_LED_OUT|FileName=LED_OUT.SchDoc|SheetNumber=3|SymbolType=Normal|RawFileName=LED_OUT.SchDoc|DesignItemId= |SourceLibraryName= |ObjectKind=Sheet Symbol|RevisionGUID= |ItemGUID= |VaultGUID= 
+Record=SheetSymbol|SourceDocument=SchematicMain.SchDoc|Designator=U_UART|SchDesignator=U_UART|FileName=UART.SchDoc|SheetNumber=4|SymbolType=Normal|RawFileName=UART.SchDoc|DesignItemId= |SourceLibraryName= |ObjectKind=Sheet Symbol|RevisionGUID= |ItemGUID= |VaultGUID= 
